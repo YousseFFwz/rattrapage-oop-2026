@@ -24,6 +24,14 @@ abstract Class Personne {
     public function getemail(){
         return $this->email ;
     }
+
+    public function setNom($nom){
+         $this->nom  = $nom ;
+    }
+    
+    public function setemail($email){
+        $this->email = $email ;
+    }
         
         
 }
